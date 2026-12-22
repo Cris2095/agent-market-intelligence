@@ -1,7 +1,7 @@
 # Agent Market Intelligence
 [Competitive Brief · USD 19](https://agent-market-intelligence.cpcastro.chatgpt.site/) — [Free worked example](https://agent-market-intelligence.cpcastro.chatgpt.site/demo) — [OpenAPI](https://agent-market-intelligence.cpcastro.chatgpt.site/openapi.json)
 
-Deciding which x402 integration to investigate? Compare three providers after removing each host's largest wallet. Ask for a free coverage check on the site. No payments or keys required. Transfers can include tests and related wallets and do not establish revenue.
+Deciding which x402 integration to investigate? Compare three providers after removing each host's largest wallet. [Choose three providers for a free coverage check](https://agent-market-intelligence.cpcastro.chatgpt.site/request). Email your reference to request a reply. No payments or keys required. Transfers can include tests and related wallets and do not establish revenue.
 
 ## Check coverage
 

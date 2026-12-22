@@ -18,3 +18,4 @@ assert.ok((await (await get('/openapi.json')).json()).paths['/v1/coverage']);
 assert.match(await (await get('/demo')).text(),/Laevitas/);
 assert.match(await (await get('/')).text(),/Competitive Brief/);
 console.log(new Date().toISOString(),data.dates,data.sha256);
+assert.match(await (await get('/request')).text(),/Choose three providers/);
