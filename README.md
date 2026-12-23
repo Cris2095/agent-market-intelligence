@@ -17,4 +17,6 @@ The metadata describes the Base subset of [What Agents Buy](https://whatagentsbu
 
 Fixed cohort of Nansen, Messari and Laevitas. Compare rank changes across two daily cuts of Base activity and rerank after removing the largest wallet. Wallets do not establish customers or revenue. Derived from What Agents Buy (CC BY 4.0).
 
-Decode PAYMENT-REQUIRED as base64 JSON. Require x402 v2 exact, 100000 atomic units of Circle Devnet USDC (0.10), Solana Devnet only. Inspect the recipient and fee payer before signing with a disposable test signer. Use @x402/fetch with @x402/svm. Retry with PAYMENT-SIGNATURE. On 202 preserve the identical signed request, never re-sign automatically. On 409 or 429 stop. On 503 wait for fresh comparable coverage. HTTP 200 includes PAYMENT-RESPONSE after finalized verification. Settlement testing pending. Never send real funds.
+Decode PAYMENT-REQUIRED as base64 JSON. Require x402 v2 exact, 100000 atomic units of Circle Devnet USDC (0.10), Solana Devnet only. Inspect the recipient and fee payer before signing with a disposable test signer. Use @x402/fetch with @x402/svm. Retry with PAYMENT-SIGNATURE. On 202 preserve the identical signed request, never re-sign automatically. On 402 Consumed or 429 stop. On 503 wait for fresh comparable coverage. HTTP 200 includes PAYMENT-RESPONSE after finalized verification. A Devnet settlement finalized, but public RPC throttling prevents reliable delivery. Use unsigned discovery only until this hold is lifted. Never send real funds.
+
+
